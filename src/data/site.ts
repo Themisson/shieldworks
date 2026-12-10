@@ -36,13 +36,15 @@ export const brand = {
 };
 
 export const githubUrl = "https://github.com/Themisson";
+export const whatsappUrl = "https://wa.me/5582991547336";
 
 export const professionalLinks: ProfessionalLink[] = [
   {
     label: "WhatsApp",
-    href: "/whatsapp",
-    tooltip: "Conversar pelo WhatsApp",
-    isInternal: true
+    // Direct link: an internal /whatsapp hop ends at a host whose robots.txt disallows
+    // crawling, and Search Console then reports our own URL as blocked by robots.txt.
+    href: whatsappUrl,
+    tooltip: "Conversar pelo WhatsApp"
   },
   {
     label: "Lattes",
