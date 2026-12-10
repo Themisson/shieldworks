@@ -1,10 +1,10 @@
+import { whatsappUrl } from "@/data/site";
 import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { routeLocale } from "@/lib/route-locale";
 import { redirect } from "next/navigation";
 
-const whatsappUrl = "https://wa.me/5582991547336";
-
+// Kept for links already in circulation; the site itself links to WhatsApp directly.
 export default function WhatsAppRedirectPage() {
   redirect(whatsappUrl);
 }

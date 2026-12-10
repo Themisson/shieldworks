@@ -15,7 +15,7 @@ import { ArticleList } from "@/components/editorial/article-list";
 import { getArticles } from "@/lib/editorial";
 import { projects } from "@/data/projects";
 import { researchLines } from "@/data/research";
-import { featuredSolutions, brand } from "@/data/site";
+import { featuredSolutions, brand, whatsappUrl } from "@/data/site";
 import { featuredPublications } from "@/data/publications";
 import { caseStudies } from "@/data/cases";
 import { translate } from "@/i18n/translations";
@@ -43,7 +43,8 @@ export function Landing({ locale }: { locale: Locale }) {
   );
   const button = (href: string, pt: string, en: string, secondary = false) => (
     <TrackedLink
-      href={url(href)}
+      href={href.startsWith("/") ? url(href) : href}
+      {...(href.startsWith("/") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
       eventName={href === "/contato" ? "cta_contact_click" : undefined}
       source="landing"
       className={`sw-button ${secondary ? "sw-button-secondary" : ""}`}
@@ -662,7 +663,7 @@ export function Landing({ locale }: { locale: Locale }) {
                 "Discuss my project",
               )}
               {button(
-                "/whatsapp",
+                whatsappUrl,
                 "Conversar pelo WhatsApp",
                 "Talk on WhatsApp",
                 true,

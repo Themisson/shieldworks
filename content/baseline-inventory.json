@@ -16,9 +16,8 @@
     "professionalLinks": [
       {
         "label": "WhatsApp",
-        "href": "/whatsapp",
-        "tooltip": "Conversar pelo WhatsApp",
-        "isInternal": true
+        "href": "https://wa.me/5582991547336",
+        "tooltip": "Conversar pelo WhatsApp"
       },
       {
         "label": "Lattes",
